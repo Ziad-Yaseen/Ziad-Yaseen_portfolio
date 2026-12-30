@@ -1,0 +1,38 @@
+name: ziad_portfolio_flutter
+description: "Ziad Yaseen's personal portfolio, built with Flutter Web."
+
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI
+  material_ui: ^1.1.0
+  cupertino_icons: ^1.0.8
+  phosphor_icons: ^3.0.1
+  gap: ^3.1.1
+
+  # State management
+  flutter_bloc: ^9.1.4
+
+  # Links and images
+  url_launcher: ^6.3.3
+  cached_network_image: ^4.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/
+    - assets/logos/
